@@ -15,18 +15,7 @@ A complete Arabic RTL Android POS and store / inventory management app for Moroc
 - Sales, inventory, and stock alerts in MAD
 - Built and delivered as a working debug APK
 
-→ [reda-lmoudir/Amanah-Store-POS](https://github.com/reda-lmoudir/Amanah-Store-POS)
-
-### 🎬 OpenKick — Offline chat replay & fullscreen chat (contribution)
-Improvements I built on top of OpenKick v1.4, the open-source unofficial Kick.com client, and proposed to the original developer.
-
-- Offline chat replay for downloaded VODs and clips, saved with the video
-- Fullscreen floating chat: draggable, resizable, dockable left / right
-- Long-VOD support up to 10+ hours, with per-hour chat chunks
-- Transparent TikTok-style chat with opacity modes
-- 120 unit tests passing
-
-→ [Contribution Issue #3 in Gallbladderz/OpenKick](https://github.com/Gallbladderz/OpenKick/issues/3)
+*Code coming soon — the project is being prepared for publishing.*
 
 ### 🌍 LingoScene — Learn English by living it
 A native Android app that teaches English to Moroccan adult beginners through real-life scenes, not translation.
@@ -35,7 +24,7 @@ A native Android app that teaches English to Moroccan adult beginners through re
 - Lesson 01 “Look Around”: real photos and real audio
 - Kotlin, Jetpack Compose, Material Design 3
 
-→ [reda-lmoudir/lingoscene-app](https://github.com/reda-lmoudir/lingoscene-app)
+*Code coming soon — the project is being prepared for publishing.*
 
 ### 🎓 TAALLAM — Premium Arabic e-learning platform
 Premium Arabic RTL e-learning platform, Phase 1 UI/UX design and visual product architecture.
